@@ -3,7 +3,7 @@
 
 package:
   name: r-qmap
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5ebad53e976b8981b01df0df37c4b1c54b7a69ff5ad0328a333d55f7163302bb
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
